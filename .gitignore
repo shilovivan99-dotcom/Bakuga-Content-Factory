@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.preview/
+*.mp4
+*.mkv
+*.wav
+.env
+.env.*
+.codex/
+.agents/
+graphify-out/
